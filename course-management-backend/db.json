@@ -1,0 +1,192 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "title": "React.js Complete Guide",
+      "instructor": "Aarav Sharma",
+      "category": "Frontend",
+      "price": 1499,
+      "duration": "12 weeks",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=600&q=80"
+    },
+    {
+      "id": "2",
+      "title": "Node.js & Express API Mastery",
+      "instructor": "Priya Nair",
+      "category": "Backend",
+      "price": 1699,
+      "duration": "10 weeks",
+      "image": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=600&q=80"
+    },
+    {
+      "id": "3",
+      "title": "Modern JavaScript (ES6+)",
+      "instructor": "Rohan Verma",
+      "category": "Programming",
+      "price": 999,
+      "duration": "8 weeks",
+      "image": "https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=600&q=80"
+    },
+    {
+      "id": "4",
+      "title": "Tailwind CSS from Scratch",
+      "instructor": "Neha Kapoor",
+      "category": "Frontend",
+      "price": 799,
+      "duration": "4 weeks",
+      "image": "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?w=600&q=80"
+    },
+    {
+      "id": "5",
+      "title": "Python for Data Science",
+      "instructor": "Vikram Rao",
+      "category": "Data Science",
+      "price": 1999,
+      "duration": "14 weeks",
+      "image": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=600&q=80"
+    },
+    {
+      "id": "6",
+      "title": "Full-Stack MERN Bootcamp",
+      "instructor": "Ananya Iyer",
+      "category": "Full Stack",
+      "price": 2499,
+      "duration": "16 weeks",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&q=80"
+    },
+    {
+      "id": "7",
+      "title": "UI/UX Design with Figma",
+      "instructor": "Kabir Mehta",
+      "category": "Design",
+      "price": 1299,
+      "duration": "6 weeks",
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80"
+    },
+    {
+      "id": "8",
+      "title": "TypeScript Essentials",
+      "instructor": "Sneha Kulkarni",
+      "category": "Programming",
+      "price": 1099,
+      "duration": "5 weeks",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80"
+    },
+    {
+      "id": "9",
+      "title": "MongoDB & Database Design",
+      "instructor": "Arjun Patel",
+      "category": "Database",
+      "price": 1199,
+      "duration": "6 weeks",
+      "image": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=600&q=80"
+    },
+    {
+      "id": "10",
+      "title": "SQL & PostgreSQL Mastery",
+      "instructor": "Divya Menon",
+      "category": "Database",
+      "price": 1299,
+      "duration": "8 weeks",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80"
+    },
+    {
+      "id": "11",
+      "title": "Git & GitHub Workflow",
+      "instructor": "Karan Malhotra",
+      "category": "DevOps",
+      "price": 599,
+      "duration": "3 weeks",
+      "image": "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=600&q=80"
+    },
+    {
+      "id": "12",
+      "title": "Docker & Containerization",
+      "instructor": "Meera Joshi",
+      "category": "DevOps",
+      "price": 1599,
+      "duration": "6 weeks",
+      "image": "https://images.unsplash.com/photo-1605745341112-85968b19335b?w=600&q=80"
+    },
+    {
+      "id": "13",
+      "title": "Next.js App Router Deep Dive",
+      "instructor": "Siddharth Gupta",
+      "category": "Frontend",
+      "price": 1799,
+      "duration": "9 weeks",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80"
+    },
+    {
+      "id": "14",
+      "title": "Java Spring Boot Fundamentals",
+      "instructor": "Rahul Deshmukh",
+      "category": "Backend",
+      "price": 1899,
+      "duration": "12 weeks",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&q=80"
+    },
+    {
+      "id": "15",
+      "title": "Data Structures & Algorithms",
+      "instructor": "Ishita Bose",
+      "category": "Computer Science",
+      "price": 2199,
+      "duration": "14 weeks",
+      "image": "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=600&q=80"
+    },
+    {
+      "id": "16",
+      "title": "AWS Cloud Practitioner",
+      "instructor": "Nikhil Sinha",
+      "category": "Cloud",
+      "price": 1999,
+      "duration": "10 weeks",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80"
+    },
+    {
+      "id": "17",
+      "title": "React Native Mobile Apps",
+      "instructor": "Pooja Shetty",
+      "category": "Mobile",
+      "price": 1899,
+      "duration": "11 weeks",
+      "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80"
+    },
+    {
+      "id": "18",
+      "title": "Machine Learning Basics",
+      "instructor": "Aditya Chatterjee",
+      "category": "AI & ML",
+      "price": 2299,
+      "duration": "12 weeks",
+      "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&q=80"
+    },
+    {
+      "id": "19",
+      "title": "Cybersecurity Fundamentals",
+      "instructor": "Tanvi Bansal",
+      "category": "Security",
+      "price": 1699,
+      "duration": "8 weeks",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&q=80"
+    },
+    {
+      "id": "20",
+      "title": "REST API Testing with Postman",
+      "instructor": "Varun Agarwal",
+      "category": "Testing",
+      "price": 899,
+      "duration": "4 weeks",
+      "image": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=600&q=80"
+    }
+  ],
+  "users": [
+    {
+      "id": "541600ee-e9ea-4288-ac9b-592ca21f483e",
+      "username": "pinky",
+      "email": "p12@gmail.com",
+      "password": "p123"
+    }
+  ]
+}
